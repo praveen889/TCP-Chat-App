@@ -1,0 +1,366 @@
+2025-11-24 18:23:04,552 INFO Server starting on 0.0.0.0:9000
+2025-11-24 18:23:04 Server started from GUI2025-11-24 18:32:43,222 ERROR Error in server loop
+Traceback (most recent call last):
+  File "E:\Praveen Parrot\chatapp\tcp-chat-app\server\server_main.py", line 96, in _serve
+    conn, addr = s.accept()
+                 ^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 295, in accept
+    fd, addr = self._accept()
+               ^^^^^^^^^^^^^^
+OSError: [WinError 10038] An operation was attempted on something that is not a socket
+2025-11-24 18:32:43,212 INFO Server stopped
+2025-11-24 18:32:43 Server stopped from GUI2025-11-24 18:34:26,083 INFO Server starting on 0.0.0.0:9000
+2025-11-24 18:34:26 Server started from GUI2025-11-24 18:34:28,818 INFO Connection from ('127.0.0.1', 61761)
+2025-11-24 18:34:35,645 INFO Connection from ('127.0.0.1', 61763)
+2025-11-24 18:34:36,894 INFO Connection from ('127.0.0.1', 61764)
+2025-11-24 18:34:54,494 INFO Connection from ('127.0.0.1', 61779)
+2025-11-24 18:35:03,239 INFO Connection from ('127.0.0.1', 61788)
+2025-11-24 18:35:03,395 INFO user active: praveen889
+2025-11-24 18:35:45,281 INFO Connection from ('127.0.0.1', 61816)
+2025-11-24 18:35:47,903 INFO Connection from ('127.0.0.1', 61817)
+2025-11-24 18:35:49,181 INFO Connection from ('127.0.0.1', 61818)
+2025-11-24 18:35:49,352 INFO user active: ayush123
+2025-11-24 18:36:03,950 INFO user offline: ayush123
+2025-11-24 18:40:45,966 INFO user offline: praveen889
+2025-11-24 18:41:27,167 INFO Connection from ('127.0.0.1', 54868)
+2025-11-24 18:41:27,316 INFO user active: ayush123
+2025-11-24 18:41:40,060 INFO Connection from ('127.0.0.1', 54873)
+2025-11-24 18:41:40,203 INFO user active: praveen889
+2025-11-24 18:45:43,266 INFO user offline: praveen889
+2025-11-24 18:45:45,096 INFO user offline: ayush123
+2025-11-24 18:49:16,212 INFO Connection from ('127.0.0.1', 50640)
+2025-11-24 18:49:41,108 INFO Connection from ('127.0.0.1', 50649)
+2025-11-24 18:49:41,277 INFO user active: Satya123
+2025-11-24 18:51:07,763 INFO Connection from ('127.0.0.1', 50691)
+2025-11-24 18:51:09,198 INFO Connection from ('127.0.0.1', 50692)
+2025-11-24 18:51:09,361 INFO user active: Praveen889
+2025-11-24 18:51:33,402 INFO user offline: Satya123
+2025-11-24 18:51:43,984 INFO user offline: Praveen889
+2025-11-24 18:51:58,302 INFO Connection from ('127.0.0.1', 61314)
+2025-11-24 18:51:58,462 INFO user active: Praveen889
+2025-11-24 18:52:25 Server started from GUI2025-11-24 18:52:26,377 ERROR Error in server loop
+Traceback (most recent call last):
+  File "E:\Praveen Parrot\chatapp\tcp-chat-app\server\server_main.py", line 96, in _serve
+    conn, addr = s.accept()
+                 ^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 295, in accept
+    fd, addr = self._accept()
+               ^^^^^^^^^^^^^^
+OSError: [WinError 10038] An operation was attempted on something that is not a socket
+2025-11-24 18:52:26,365 INFO Server stopped
+2025-11-24 18:52:26 Server stopped from GUI2025-11-24 18:52:45,982 INFO Server starting on 0.0.0.0:9000
+2025-11-24 18:52:45 Server started from GUI2025-11-24 18:53:04,614 INFO Connection from ('127.0.0.1', 61343)
+2025-11-24 18:53:04,742 INFO user active: Praveen889
+2025-11-24 18:53:42,068 INFO user offline: Praveen889
+2025-11-24 19:18:55,532 INFO Server starting on 0.0.0.0:9000
+2025-11-24 19:18:55 Server started from GUI2025-11-24 19:19:17,477 INFO Connection from ('127.0.0.1', 56271)
+2025-11-24 19:19:17,846 INFO user active: Praveen889
+2025-11-24 19:46:58,201 INFO Server stopped
+2025-11-24 19:46:58 Server stopped from GUI2025-11-24 19:46:58,199 ERROR Error in server loop
+Traceback (most recent call last):
+  File "E:\Praveen Parrot\chatapp\tcp-chat-app\server\server_main.py", line 96, in _serve
+    conn, addr = s.accept()
+                 ^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 295, in accept
+    fd, addr = self._accept()
+               ^^^^^^^^^^^^^^
+OSError: [WinError 10038] An operation was attempted on something that is not a socket
+2025-11-24 20:09:05,892 INFO Server starting on 0.0.0.0:9000
+2025-11-24 20:09:05 Server started from GUI2025-11-24 20:09:09,105 INFO Connection from ('127.0.0.1', 53124)
+2025-11-24 20:09:09,321 INFO user active: Praveen889
+2025-11-24 20:10:08,712 INFO Connection from ('127.0.0.1', 52379)
+2025-11-24 20:10:08,905 INFO user active: Satya123
+2025-11-24 20:43:31,660 INFO Server starting on 0.0.0.0:9000
+2025-11-24 20:43:31 Server started from GUI2025-11-24 20:43:51,385 INFO Connection from ('127.0.0.1', 63293)
+2025-11-24 20:44:51,308 INFO Connection from ('127.0.0.1', 57762)
+2025-11-24 20:44:59,200 INFO Connection from ('127.0.0.1', 57799)
+2025-11-24 20:46:07,605 INFO Connection from ('127.0.0.1', 60855)
+2025-11-24 20:47:54,193 INFO Connection from ('127.0.0.1', 53987)
+2025-11-24 20:49:35 Server started from GUI2025-11-24 20:49:36,534 ERROR Error in server loop
+Traceback (most recent call last):
+  File "E:\Praveen Parrot\chatapp\tcp-chat-app\server\server_main.py", line 96, in _serve
+    conn, addr = s.accept()
+                 ^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 295, in accept
+    fd, addr = self._accept()
+               ^^^^^^^^^^^^^^
+OSError: [WinError 10038] An operation was attempted on something that is not a socket
+2025-11-24 20:49:36,523 INFO Server stopped
+2025-11-24 20:49:37 Server stopped from GUI2025-11-24 20:50:07,843 INFO Server starting on 0.0.0.0:9000
+2025-11-24 20:50:07 Server started from GUI2025-11-24 20:50:14,843 INFO Connection from ('127.0.0.1', 50710)
+2025-11-24 20:50:30,005 INFO Connection from ('127.0.0.1', 62877)
+2025-11-24 20:52:27,919 INFO Connection from ('127.0.0.1', 56277)
+2025-11-24 20:53:26,677 INFO Server starting on 0.0.0.0:9000
+2025-11-24 20:53:26 Server started from GUI2025-11-24 20:53:33,052 INFO Connection from ('127.0.0.1', 54521)
+2025-11-24 20:55:46,752 INFO Connection from ('127.0.0.1', 56184)
+2025-11-24 20:55:46,959 INFO user active: Praveen889
+2025-11-24 21:15:15,986 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:15:15 Server started from GUI2025-11-24 21:15:29,563 INFO Connection from ('127.0.0.1', 60624)
+2025-11-24 21:15:29,789 INFO user active: Praveen889
+2025-11-24 21:15:29,801 INFO user offline: Praveen889
+2025-11-24 21:15:43,934 INFO Connection from ('127.0.0.1', 60636)
+2025-11-24 21:15:44,061 INFO user active: Praveen889
+2025-11-24 21:15:44,066 INFO user offline: Praveen889
+2025-11-24 21:15:53,486 ERROR Error in server loop
+Traceback (most recent call last):
+  File "E:\Praveen Parrot\chatapp\tcp-chat-app\server\server_main.py", line 96, in _serve
+    conn, addr = s.accept()
+                 ^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 295, in accept
+    fd, addr = self._accept()
+               ^^^^^^^^^^^^^^
+OSError: [WinError 10038] An operation was attempted on something that is not a socket
+2025-11-24 21:15:53,486 INFO Server stopped
+2025-11-24 21:15:53 Server stopped from GUI2025-11-24 21:15:55,529 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:15:55 Server started from GUI2025-11-24 21:16:08,443 INFO Connection from ('127.0.0.1', 60656)
+2025-11-24 21:16:08,563 INFO user active: Satya123
+2025-11-24 21:16:08,566 INFO user offline: Satya123
+2025-11-24 21:20:57,790 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:20:57 Server started from GUI2025-11-24 21:21:11,336 INFO Connection from ('127.0.0.1', 55344)
+2025-11-24 21:21:11,452 INFO user active: Satya123
+2025-11-24 21:21:11,461 INFO user offline: Satya123
+2025-11-24 21:22:02,525 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:22:02 Server started from GUI2025-11-24 21:22:10,366 INFO Connection from ('127.0.0.1', 55370)
+2025-11-24 21:22:10,489 INFO user active: Satya123
+2025-11-24 21:22:10,495 INFO user offline: Satya123
+2025-11-24 21:24:45,289 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:24:45 Server started from GUI2025-11-24 21:24:51,107 INFO Connection from ('127.0.0.1', 53085)
+2025-11-24 21:24:51,222 INFO user active: Satya123
+2025-11-24 21:25:23,300 INFO Connection from ('127.0.0.1', 53113)
+2025-11-24 21:25:23,428 INFO user active: Praveen889
+2025-11-24 21:28:33,059 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:28:33 Server started from GUI2025-11-24 21:28:56,109 INFO Connection from ('127.0.0.1', 50947)
+2025-11-24 21:28:56,224 INFO user active: Praveen889
+2025-11-24 21:29:16,139 INFO user offline: Praveen889
+2025-11-24 21:30:08,810 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:30:08 Server started from GUI2025-11-24 21:30:49,731 INFO Connection from ('127.0.0.1', 51008)
+2025-11-24 21:30:49,863 INFO user active: Praveen889
+2025-11-24 21:35:08,633 INFO user offline: Praveen889
+2025-11-24 21:39:04,025 INFO Server stopped
+2025-11-24 21:39:04,041 ERROR Error in server loop
+Traceback (most recent call last):
+  File "E:\Praveen Parrot\chatapp\tcp-chat-app\server\server_main.py", line 96, in _serve
+    conn, addr = s.accept()
+                 ^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 295, in accept
+    fd, addr = self._accept()
+               ^^^^^^^^^^^^^^
+OSError: [WinError 10038] An operation was attempted on something that is not a socket
+2025-11-24 21:39:04 Server stopped from GUI2025-11-24 21:44:06,450 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:44:06 Server started from GUI2025-11-24 21:44:42,376 INFO Connection from ('127.0.0.1', 60906)
+2025-11-24 21:44:42,532 INFO user active: Praveen889
+2025-11-24 21:50:57,051 INFO user offline: Praveen889
+2025-11-24 21:51:08,831 INFO Connection from ('127.0.0.1', 51024)
+2025-11-24 21:51:09,044 INFO user active: Praveen889
+2025-11-24 21:51:22,179 INFO user offline: Praveen889
+2025-11-24 21:51:50,221 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:51:50 Server started from GUI2025-11-24 21:52:06,020 INFO Connection from ('127.0.0.1', 64109)
+2025-11-24 21:52:06,142 INFO user active: Praveen889
+2025-11-24 21:52:06,150 INFO user offline: Praveen889
+2025-11-24 21:58:47,340 INFO Server stopped
+2025-11-24 21:58:47,339 ERROR Error in server loop
+Traceback (most recent call last):
+  File "E:\Praveen Parrot\chatapp\tcp-chat-app\server\server_main.py", line 96, in _serve
+    conn, addr = s.accept()
+                 ^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 295, in accept
+    fd, addr = self._accept()
+               ^^^^^^^^^^^^^^
+OSError: [WinError 10038] An operation was attempted on something that is not a socket
+2025-11-24 21:58:47 Server stopped from GUI2025-11-24 21:58:59,186 INFO Server starting on 0.0.0.0:9000
+2025-11-24 21:58:59 Server started from GUI2025-11-24 21:59:14,644 INFO Connection from ('127.0.0.1', 55193)
+2025-11-24 21:59:14,770 INFO user active: Praveen889
+2025-11-24 21:59:14,781 INFO user offline: Praveen889
+2025-11-24 22:06:44,417 INFO Server starting on 0.0.0.0:9000
+2025-11-24 22:06:44 Server started from GUI2025-11-24 22:06:58,998 INFO Connection from ('127.0.0.1', 59793)
+2025-11-24 22:06:59,115 INFO user active: Praveen889
+2025-11-24 22:07:10,186 INFO user offline: Praveen889
+2025-11-24 22:08:01,139 INFO Server starting on 0.0.0.0:9000
+2025-11-24 22:08:01 Server started from GUI2025-11-24 22:08:19,640 INFO Connection from ('127.0.0.1', 63915)
+2025-11-24 22:08:19,771 INFO user active: Praveen889
+2025-11-24 22:08:43,278 INFO Connection from ('127.0.0.1', 63939)
+2025-11-24 22:08:43,413 INFO user active: Satya123
+2025-11-24 22:10:01,187 INFO user offline: Satya123
+2025-11-24 22:10:02,044 INFO user offline: Praveen889
+2025-11-24 22:10:36,326 INFO Server starting on 0.0.0.0:9000
+2025-11-24 22:10:36 Server started from GUI2025-11-24 22:10:40,675 INFO Connection from ('127.0.0.1', 63099)
+2025-11-24 22:10:40,830 INFO user active: Praveen889
+2025-11-24 22:16:50,006 INFO user offline: Praveen889
+2025-11-24 22:20:26,989 INFO Server starting on 0.0.0.0:9000
+2025-11-24 22:20:26 Server started from GUI2025-11-24 22:20:45,786 INFO Connection from ('127.0.0.1', 59624)
+2025-11-24 22:20:45,905 INFO user active: Praveen889
+2025-11-24 22:21:16,550 INFO user offline: Praveen889
+2025-11-24 22:21:34,811 INFO Connection from ('127.0.0.1', 54155)
+2025-11-24 22:21:34,932 INFO user active: Satya123
+2025-11-24 22:27:26,590 INFO Server starting on 0.0.0.0:9000
+2025-11-24 22:27:26 Server started from GUI2025-11-24 22:27:45,977 INFO Connection from ('127.0.0.1', 63293)
+2025-11-24 22:27:46,154 INFO user active: Praveen889
+2025-11-24 22:46:00,930 INFO Server starting on 0.0.0.0:9000
+2025-11-24 22:46:00 Server started from GUI2025-11-24 22:47:40,094 INFO Server starting on 0.0.0.0:9000
+2025-11-24 22:47:40 Server started from GUI2025-11-24 22:47:46,294 INFO Server stopped
+2025-11-24 22:47:46 Server stopped from GUI2025-11-24 22:48:43,414 INFO Server starting on 0.0.0.0:9000
+2025-11-24 22:48:43 Server started from GUI2025-11-24 22:53:11,097 INFO Server starting on 0.0.0.0:8000
+2025-11-24 22:53:11 Server started from GUI2025-11-24 22:57:05,652 INFO Connection from ('127.0.0.1', 52547)
+2025-11-24 22:57:05,735 INFO user active: Satya123
+2025-11-24 23:00:56,450 INFO Server starting on 0.0.0.0:8000
+2025-11-24 23:00:56 Server started from GUI2025-11-24 23:01:19,202 INFO Connection from ('127.0.0.1', 53091)
+2025-11-24 23:01:19,286 INFO user active: Satya123
+2025-11-24 23:12:51,503 INFO Server starting on 0.0.0.0:8000
+2025-11-24 23:12:51 Server started from GUI2025-11-24 23:13:18,904 INFO Connection from ('127.0.0.1', 55151)
+2025-11-24 23:13:18,987 INFO user active: Praveen889
+2025-11-24 23:18:28,912 INFO user offline: Praveen889
+2025-11-24 23:18:45,141 INFO Connection from ('127.0.0.1', 55977)
+2025-11-24 23:18:45,223 INFO user active: Satya123
+2025-11-24 23:19:48,975 INFO Connection from ('127.0.0.1', 56131)
+2025-11-24 23:19:49,057 INFO user active: Praveen889
+2025-11-25 18:19:56,075 INFO Server starting on 0.0.0.0:8000
+2025-11-25 18:19:56 Server started from GUI2025-11-25 18:20:22,711 INFO Connection from ('127.0.0.1', 58168)
+2025-11-25 18:20:22,796 INFO user active: Praveen889
+2025-11-25 18:21:04,477 INFO Connection from ('127.0.0.1', 58185)
+2025-11-25 18:21:04,559 INFO user active: Satya123
+2025-11-25 18:29:14,515 INFO user offline: Satya123
+2025-11-25 18:29:18,721 INFO user offline: Praveen889
+2025-11-25 18:29:29,886 INFO Connection from ('127.0.0.1', 59379)
+2025-11-25 18:29:29,937 INFO user active: Praveen889
+2025-11-25 18:30:03,587 INFO Connection from ('127.0.0.1', 59460)
+2025-11-25 18:30:03,647 INFO user active: Satya123
+2025-11-25 18:32:43,606 INFO user offline: Satya123
+2025-11-25 18:32:56,766 INFO Connection from ('127.0.0.1', 59724)
+2025-11-25 18:32:56,850 INFO user active: Satya123
+2025-11-25 18:51:24,406 INFO user offline: Praveen889
+2025-11-25 18:51:27,193 INFO user offline: Satya123
+2025-11-25 18:51:46,360 INFO Connection from ('127.0.0.1', 61745)
+2025-11-25 18:51:51,676 INFO Connection from ('127.0.0.1', 61754)
+2025-11-25 18:51:51,759 INFO user active: Praveen889
+2025-11-25 18:55:17,805 INFO user offline: Praveen889
+2025-11-25 18:55:31,347 INFO Connection from ('127.0.0.1', 62225)
+2025-11-25 18:55:31,428 INFO user active: Satya123
+2025-11-25 18:57:45,631 INFO user offline: Satya123
+2025-11-25 18:58:05,728 INFO Connection from ('127.0.0.1', 62572)
+2025-11-25 18:58:05,802 INFO user active: Satya123
+2025-11-25 18:58:44,644 INFO Server starting on 0.0.0.0:8000
+2025-11-25 18:58:44 Server started from GUI2025-11-25 18:59:10,177 INFO Connection from ('127.0.0.1', 62740)
+2025-11-25 18:59:10,256 INFO user active: Satya123
+2025-11-25 19:11:48,927 INFO Server starting on 0.0.0.0:8000
+2025-11-25 19:11:48 Server started from GUI2025-11-25 19:12:06,446 INFO Connection from ('127.0.0.1', 64339)
+2025-11-25 19:12:06,532 INFO user active: Satya123
+2025-11-25 19:14:04,383 INFO user offline: Satya123
+2025-11-25 19:14:59,626 INFO Connection from ('127.0.0.1', 64740)
+2025-11-25 19:14:59,709 INFO user active: Satya123
+2025-11-25 19:22:18,632 INFO user offline: Satya123
+2025-11-25 19:33:19,317 INFO Server starting on 0.0.0.0:8000
+2025-11-25 19:33:19 Server started from GUI2025-11-25 19:33:32,453 INFO Connection from ('127.0.0.1', 50941)
+2025-11-25 19:33:32,536 INFO user active: Praveen889
+2025-11-25 19:33:54,668 INFO Connection from ('127.0.0.1', 51035)
+2025-11-25 19:33:54,748 INFO user active: Satya123
+2025-11-25 19:43:24,338 INFO Server starting on 0.0.0.0:8000
+2025-11-25 19:43:24 Server started from GUI2025-11-25 19:43:53,956 INFO Connection from ('127.0.0.1', 52578)
+2025-11-25 19:43:54,037 INFO user active: Praveen889
+2025-11-25 19:44:18,441 INFO Connection from ('127.0.0.1', 52616)
+2025-11-25 19:44:18,523 INFO user active: Satya123
+2025-11-25 19:44:48,322 INFO user offline: Praveen889
+2025-11-25 19:44:49,921 INFO Connection from ('127.0.0.1', 52679)
+2025-11-25 19:44:50,000 INFO user active: Praveen889
+2025-11-25 19:45:06,837 INFO user offline: Praveen889
+2025-11-25 19:45:27,623 INFO Connection from ('127.0.0.1', 52754)
+2025-11-25 19:45:27,708 INFO user active: Praveen889
+2025-11-25 20:16:37,195 INFO user offline: Satya123
+2025-11-25 20:16:45,277 INFO user offline: Praveen889
+2025-11-25 20:17:06,114 INFO Server starting on 0.0.0.0:8000
+2025-11-25 20:17:06 Server started from GUI2025-11-25 20:17:21,410 INFO Connection from ('127.0.0.1', 54587)
+2025-11-25 20:17:21,494 INFO user active: Praveen889
+2025-11-25 20:17:40,663 INFO Connection from ('127.0.0.1', 54625)
+2025-11-25 20:17:40,747 INFO user active: Satya123
+2025-11-25 20:17:52,343 INFO user offline: Satya123
+2025-11-25 20:17:54,711 INFO Connection from ('127.0.0.1', 54654)
+2025-11-25 20:17:54,795 INFO user active: Satya123
+2025-11-25 20:18:56,692 INFO Server stopped
+2025-11-25 20:18:56 Server stopped from GUI2025-11-25 20:19:17,059 INFO Server starting on 0.0.0.0:8000
+2025-11-25 20:19:17 Server started from GUI2025-11-25 20:19:29,909 INFO Connection from ('127.0.0.1', 54804)
+2025-11-25 20:19:29,991 INFO user active: Satya123
+2025-11-25 20:19:52,224 INFO Connection from ('127.0.0.1', 54853)
+2025-11-25 20:19:52,304 INFO user active: Praveen889
+2025-11-25 20:20:45,423 INFO user offline: Praveen889
+2025-11-25 20:20:47,024 INFO Connection from ('127.0.0.1', 54942)
+2025-11-25 20:20:47,108 INFO user active: Praveen889
+2025-11-25 20:32:01,031 INFO Server starting on 0.0.0.0:8000
+2025-11-25 20:32:01 Server started from GUI2025-11-25 20:32:23,433 INFO Connection from ('127.0.0.1', 56316)
+2025-11-25 20:32:23,517 INFO user active: Praveen889
+2025-11-25 20:33:37,131 INFO Connection from ('127.0.0.1', 56425)
+2025-11-25 20:33:43,614 INFO Connection from ('127.0.0.1', 56446)
+2025-11-25 20:33:43,698 INFO user active: Satya123
+2025-11-25 20:42:42,994 INFO user offline: Satya123
+2025-11-25 20:42:45,614 INFO user offline: Praveen889
+2025-11-25 20:43:11,136 INFO Server starting on 0.0.0.0:8000
+2025-11-25 20:43:11 Server started from GUI2025-11-25 20:43:31,604 INFO Connection from ('127.0.0.1', 57809)
+2025-11-25 20:43:31,688 INFO user active: Satya123
+2025-11-25 20:43:49,354 INFO Connection from ('127.0.0.1', 57835)
+2025-11-25 20:43:49,435 INFO user active: Praveen889
+2025-11-25 20:59:28,993 INFO Server starting on 0.0.0.0:8000
+2025-11-25 20:59:28 Server started from GUI2025-11-25 20:59:44,628 INFO Connection from ('127.0.0.1', 59889)
+2025-11-25 20:59:44,710 INFO user active: Praveen889
+2025-11-25 20:59:56,661 INFO user offline: Praveen889
+2025-11-25 20:59:58,560 INFO Connection from ('127.0.0.1', 59914)
+2025-11-25 20:59:58,643 INFO user active: Praveen889
+2025-11-25 21:00:38,044 INFO user offline: Praveen889
+2025-11-25 21:00:39,561 INFO Connection from ('127.0.0.1', 60007)
+2025-11-25 21:00:39,643 INFO user active: Praveen889
+2025-11-25 21:06:12,785 INFO user offline: Praveen889
+2025-11-25 21:06:25,690 INFO Connection from ('127.0.0.1', 60753)
+2025-11-25 21:06:25,771 INFO user active: Satya123
+2025-11-25 21:08:45,211 INFO user offline: Satya123
+2025-11-25 21:08:57,503 INFO Connection from ('127.0.0.1', 61028)
+2025-11-25 21:08:57,583 INFO user active: Praveen889
+2025-11-25 21:09:30,490 INFO user offline: Praveen889
+2025-11-25 21:11:57,517 INFO Connection from ('127.0.0.1', 61450)
+2025-11-25 21:12:04,751 INFO Connection from ('127.0.0.1', 61474)
+2025-11-25 21:12:04,835 INFO user active: Praveen889
+2025-11-25 21:14:42,160 INFO user offline: Praveen889
+2025-11-25 21:14:53,565 INFO Connection from ('127.0.0.1', 61816)
+2025-11-25 21:14:53,649 INFO user active: Satya123
+2025-11-25 21:15:40,171 INFO user offline: Satya123
+2025-11-25 21:15:51,766 INFO Connection from ('127.0.0.1', 61958)
+2025-11-25 21:15:51,844 INFO user active: Praveen889
+2025-11-25 21:16:43,566 INFO user offline: Praveen889
+2025-11-25 21:25:38,992 INFO Connection from ('127.0.0.1', 63104)
+2025-11-25 21:25:39,076 INFO user active: Praveen889
+2025-11-25 21:27:42,787 INFO user offline: Praveen889
+2025-11-25 21:27:56,740 INFO Connection from ('127.0.0.1', 63379)
+2025-11-25 21:27:56,798 INFO user active: Praveen889
+2025-11-25 21:28:19,276 INFO user offline: Praveen889
+2025-11-25 21:29:38,390 INFO Connection from ('127.0.0.1', 63662)
+2025-11-25 21:29:38,464 INFO user active: Praveen889
+2025-11-25 21:30:47,799 INFO user offline: Praveen889
+2025-11-25 21:31:04,323 INFO Connection from ('127.0.0.1', 63829)
+2025-11-25 21:31:04,401 INFO user active: Praveen889
+2025-11-25 21:31:27,232 INFO user offline: Praveen889
+2025-11-25 21:31:39,187 INFO Connection from ('127.0.0.1', 63922)
+2025-11-25 21:31:39,271 INFO user active: Praveen889
+2025-11-25 21:32:58,103 INFO Connection from ('127.0.0.1', 64053)
+2025-11-25 21:32:58,184 INFO user active: Satya123
+2025-11-27 10:29:30,834 INFO user offline: Praveen889
+2025-11-27 10:29:34,023 INFO user offline: Satya123
+2025-11-27 10:29:53,231 INFO Connection from ('127.0.0.1', 52230)
+2025-11-27 10:29:53,299 INFO user active: Praveen889
+2025-11-27 10:30:18,995 INFO Connection from ('127.0.0.1', 52301)
+2025-11-27 10:30:19,077 INFO user active: Satya123
+2025-11-27 10:37:26,362 INFO user offline: Praveen889
+2025-11-27 10:37:30,851 INFO user offline: Satya123
+2025-11-27 10:37:46,058 INFO Connection from ('127.0.0.1', 53339)
+2025-11-27 10:37:46,127 INFO user active: Praveen889
+2025-11-27 10:38:03,082 INFO Connection from ('127.0.0.1', 53359)
+2025-11-27 10:38:03,133 INFO user active: Satya123
+2025-11-27 11:44:57,116 INFO user offline: Satya123
+2025-11-27 11:44:58,712 INFO user offline: Praveen889
+2025-11-27 11:45:59,995 INFO Server starting on 0.0.0.0:8000
+2025-11-27 11:46:00 Server started from GUI2025-11-27 11:46:02,801 INFO Connection from ('127.0.0.1', 62547)
+2025-11-27 11:46:02,884 INFO user active: Praveen889
+2025-11-27 11:46:25,862 INFO Connection from ('127.0.0.1', 62579)
+2025-11-27 11:46:25,939 INFO user active: Satya123
+2025-11-27 11:47:13,553 INFO user offline: Satya123
+2025-11-27 11:47:15,571 INFO user offline: Praveen889
+2025-11-27 17:50:17,867 INFO Server starting on 0.0.0.0:8000
+2025-11-27 17:50:17 Server started from GUI2025-11-27 17:50:28,436 INFO Connection from ('127.0.0.1', 62137)
+2025-11-27 17:50:28,486 INFO user active: Praveen889
+2025-11-27 17:50:41,853 INFO Connection from ('127.0.0.1', 62164)
+2025-11-27 17:50:41,904 INFO user active: Satya123
